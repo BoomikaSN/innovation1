@@ -1,0 +1,48 @@
+ p{
+    margin: 0;
+    padding: 0;
+ }
+ .container{
+        height: 200vh;
+        width:2050vh;
+        padding-top:17vh;
+        background-color: rgb(28, 109, 152);
+
+    }
+
+    .container1{
+        height: 78vh;
+        width:55vh;
+        border-radius:10px;
+        background-color: rgb(240, 234, 225);
+        margin-left:50vh;
+        padding-top:2vh;
+        padding-left:2vh;
+        display: inline-block;
+
+    }
+    .container2{
+        height: 78vh;
+        width:55vh;
+        border-radius:10px;
+        background-color: rgb(240, 234, 225);
+        margin-left:50px;
+        padding-top:2vh;
+        padding-left:2vh;
+        display: inline-block;
+
+    }
+
+    .pic{
+        height:32vh;
+        width:30vh;
+        margin-left: 11vh;
+        margin-top: 25px;
+        
+    }
+    .btn{
+        height:9vh;
+        width:18vh;
+        margin-left:5vh;
+
+    }
